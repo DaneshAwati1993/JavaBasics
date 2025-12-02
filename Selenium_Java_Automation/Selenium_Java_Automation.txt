@@ -1,0 +1,886 @@
+
+
+
+
+Day-22 : 
+
+Locators 
+------------------------
+
+id
+name
+linktext
+partiallinktext
+
+class
+tagname
+
+-------------------------------------
+
+Day-23 : 
+
+Locators 
+------------------------
+
+css selector : cascading style sheet 
+-----------------
+
+tag id			--tag#id
+tag class		--tag.classname
+tag attribute		--tag[attribute='value']
+tag class attribute	--tag.classname[attribute='value']
+
+-------------------------------------------------------------------
+
+Day-23 : 
+
+Locators : XPath : XPath is an address of an element.
+------------------------
+
+DOM : Document object model.
+
+types : 
+----------------------------
+1. Absolute XPath 	Ex : /html/body/div[6]/div[1]/div[2]/div[2]/form/input
+2. Relative XPath	Ex : //*[@id="small-searchterms"]
+
+
+
+Day-26 : 
+
+Web driver methods : 
+------------------------	
+1. get methods
+2. Conditional methods
+3. browser methods
+4. navigational methods
+5. wait methods
+
+----------------------------------------------
+
+1. get methods : 
+
+----------------------------
+geturl() : - Opens the url on browser.
+getTitle() : - Returns Title of the page.
+getCurrentUrl() : - Returns URL of the page.
+getPageSource() : - Returns the code of the page.
+getWindowHandle() : - Returns ID of the single browser window.
+getWindowHandles() : - Returns ID's of the multiple browser windows.
+
+----------------------------------------------------------------------
+
+2. Conditional Methods : 
+----------------------------
+
+isdisplayed()	: - We can check the Display status of the Element
+isEnabled()	: - We can check enable/disable status of the element/operational  element.
+IsSelected()	: - We can use to check the Element is selected ot not.
+
+----------------------------------------------------------------------
+
+3. Browser Methods : 
+----------------------------
+close()	: - Close the current window.
+quit()	: - Close all the window from the current browser.
+
+
+-------------------------------------------------------------------------------------------------
+
+Day-27 : 
+
+Wait commands : 
+------------------------
+
+Synchronization
+
+Thread.sleep();
+
+1.implicit wait
+2.explicit/fluent wait
+
+-------------------------------------------------
+
+Day-28 : 
+
+Navigational commands : 
+------------------------
+navigate().to(url)
+navigate().back()
+navigate().forward()
+navigate().refresh()
+
+
+driver.get() -----Accepts URL in string format only.
+driver.navigate().to() -----Accepts URL in string format and URL object format.
+
+-----------------------------------------------
+
+Day-29 : 
+------------------------
+1. Handling CheckBoxes  : 
+2. Alerts/Popups	:
+
+
+Alert myalert=driver.switch().alert();
+
+myalert.accept()
+myalert.dismiss()
+myalert.getText()
+myalert.sendKeys(text)
+
+Authenticated popup
+
+http://the-internet.herokuapp.com/basic_auth
+
+http://username:password@the-internet.herokuapp.com/basic_auth
+
+http://admin:admin@the-internet.herokuapp.com/basic_auth
+
+
+-------------------------------------------------------------------------------------
+
+Day-30 : 
+
+ Handling Frames/iFrames & Nested iFrames
+---------------------------------------------------------------
+
+Frames : 
+------------------
+driver.switch().frame(name)
+driver.switch().frame(id)
+driver.switch().frame(webelement)
+driver.switch().frame(index)
+
+driver.switchTo().defaultContent()
+
+----------------------------------------
+3types of switching methods 
+
+-------------------------------
+1. browser window 
+	driver.switchto().window().(windowID/window handle)
+
+2. alerts
+	driver.switch().alert()
+
+3. Frames 
+	driver.switchto().frame()
+
+----------------------------------------------------------------------
+
+Day-31 : 
+
+Dropdown Box : 
+---------------------------------------------------------------
+
+1. Select Dropdown
+2. Bootstrap Dropdown
+3. Hidden Dropdown
+
+-----------------------------------
+
+1. Select Dropdown
+--------------------------
+SelectByVisibleText()
+SelectByValue()
+SelectByIndex()
+
+getOptions() ----get all options from the dropdown
+
+
+//assignment : 
+1. Handle country dropdown with/without select class : 
+
+https://phppot.com/demo/jquery-dependent-dropdown-list-countries-and-states/
+
+a.count total number of options
+b.print all the options
+c.select any 1 option
+
+2.Hidden dropdowns
+orange hrm-pim-employee status
+
+3.https://testautomationpractice.blogspot.com/
+colors multi select box
+
+-----------------------------------------------------------------------------
+
+Day-32 : 
+
+Web Tables :
+-------------------
+
+1. Static Web Table
+2. Dynamic Web Table
+3. Table with Pagination
+
+
+Assignment : 
+-------------------------------
+1. https://blazedemo.com/
+
+select cities and select lowest price -- click on that choose this flight and fill all data and purchase flight ---validate the final message
+
+
+Day-32 : 
+
+Dynamic Pagination : 
+-------------------
+https://testautomationpractice.blogspot.com/
+https://opensource-demo.orangehrmlive.com/demo/index.php/admin/viewSystemUsers
+
+
+Day-34 : 
+
+Date Picker/Calender :
+-------------------
+
+Assingment : 
+-------------------------------------------
+Auto Suggestion & Date Picker 
+
+1) https://dummy-tickets.com/buyticket
+
+2) https://www.dummyticket.com/dummy-ticket-for-visa-application/
+
+
+---------------------------------------------------------------------------------------------
+
+Day-35 : 
+
+Mouse actions : 
+------------------------
+
+1. Mouse Hover  --MoveToElement(element)
+2. Right Click	--Contextclick(element)
+3. Left Click 	--doubleClick(element)
+4. Drag and Drop--dragAndDrop(source,destination)
+
+
+build() -- Create an action
+perform() -- complete the action
+
+Actions vs Action : 
+------------------------------------
+Actions : class, will be used to perform mouse actions.
+Action  : interface, will be used to store the  created actions.
+
+
+Assignemnt : 
+------------------------------------------
+https://testautomationpractice.blogspot.com/  -- double click an drag and drop 
+
+---------------------------------------------------------------------------------
+
+Day-36 :
+
+Slider : 
+-----------------
+
+draganddropby(object,x,y)
+
+-------------------------------
+
+KeyBoard Actions : 
+-----------------------
+
+KeyDown(keys."key").sendKeys("").KeyUp(keys."key").perform();  ----combination
+
+KeyDown(keys."key").KeyUp(keys."key").perform();  ----single Key
+
+KeyDown();
+KeyUp();
+
+---------------------------------
+
+Tabsandwindows : 
+------------------------------------------
+
+driver.switchTo().newWindow(WindowType.TAB);  //New Tab 
+
+
+driver.switchTo().newWindow(WindowType.WINDOW);  //New Window 
+
+----------------------------------------------------------------------------
+
+Day-37 :
+
+JavScriptExecutor : 
+-----------------
+
+executeScript() : We can execute the javascript statements 
+
+sendKeys()
+Click()
+------------------------------------
+
+Scrollbar : 
+--------------------------------
+Y - Axis 
+
+1. ScrollDown page by pixle value		
+js.executeScript("window.scrollBy(0,3000)","");
+System.out.println(js.executeScript("return window.pageYOffset;"));
+
+2. ScrollDown page still element visible
+WebElement element=driver.findElement(By.xpath("//h2[normalize-space()='Visitors']"));
+js.executeScript("arguments[0].scrollIntoView();",element);
+
+3. ScrollDown page unitll end of document
+js.executeScript("window.scrollBy(0,document.body.scrollHeight)");
+
+4. ScrollDown page to initial position
+js.executeScript("window.scrollBy(0,-document.body.scrollHeight)");
+
+
+X - Axis 
+
+1. ScrollDown page by pixle value		
+js.executeScript("window.scrollBy(300,0)","");
+System.out.println(js.executeScript("return window.pageYOffset;"));
+
+---------------------------------------------------------------------------------------
+
+Upload Files : 
+----------------------
+
+//Single File Uplaod : 
+		driver.findElement(By.xpath("//input[@id='filesToUpload']")).sendKeys("D:\\From_Old_Laptop\\Full_Back_Up\\Work\\LAC_RAC\\Evidences\\BIBI-4871\\BIBI-4887.odt");
+
+----------------------------------------------------------------------------------------
+
+Day-38 :
+
+Screenshot capturing : 
+-----------------
+1.Full Page
+2.SPecific Area
+3.Particular image
+
+
+ChromeOptions : 
+EdgeOptions
+FirefoxOptions 
+
+ChromeOptions :
+-----------------------
+1. Headless Testing : 
+
+ChromeOptions Options=new ChromeOptions();
+Options.addArguments("--headless=new");
+
+2. SSL Handling : 
+ChromeOptions Options=new ChromeOptions();
+Options.setAcceptInsecureCerts(true);
+
+3. Remove Chrome is being handled by automated software  :
+ChromeOptions Options=new ChromeOptions();
+Options.setExperimentalOption("excludeSwitches", new String[] {"enable-automation"})
+
+4. incognito mode Testing : 
+ChromeOptions Options=new ChromeOptions();
+Options.addArguments("--incognito");
+
+
+Enable Extensions on run in automation : 
+--------------------------------------------------
+1. Add CRX extractor/downloader to chrome browser 
+2. Add selector hub plugin chrome browser
+3. Capture crx file for selector hub extension
+4. pass crx file  path in automation  script in chrome browser
+
+
+ChromeOptions Options=new ChromeOptions();
+Options.addExtensions(file);
+
+add blocker : 
+AdBlocker 
+uBlock-Origin
+
+----------------------------------------------------------------------------------
+
+Day-39 : 
+
+Broken Links : 
+-------------------------
+
+1. Link href='https://xyz.com'
+2. 'https://xyz.com' ---- server  ---- status code.
+3. status code <400 ---- not a broken link.
+   status code >=400 ---- broken link.
+-------------------------------------------------------
+
+Shadow DOM : 
+----------------
+
+xpath cannot handle shadow DOM
+Only CSS can be used to locate element from shadom DOM.
+
+//This Element is inside single shadow DOM.
+
+SearchContext shadow = driver.findElement(By.cssSelector("#shadow-root")).getShadowRoot();
+Thread.sleep(1000);
+shadow.findElement(By.cssSelector("#shadow-element"));
+
+//This Element is inside 2 Nested shadow DOM.
+
+SearchContext shadow0 = driver.findElement(By.cssSelector("#shadow-root")).getShadowRoot();
+Thread.sleep(1000);
+
+SearchContext shadow1 = shadow0.findElement(By.cssSelector("#inner-shadow-dom")).getShadowRoot();
+Thread.sleep(1000);
+
+shadow1.findElement(By.cssSelector("#nested-shadow-element"));
+
+//This Element is inside 3 Nested shadow DOM.
+
+SearchContext shadow0 = driver.findElement(By.cssSelector("#shadow-root")).getShadowRoot();
+Thread.sleep(1000);
+
+SearchContext shadow1 = shadow0.findElement(By.cssSelector("#inner-shadow-dom")).getShadowRoot();
+Thread.sleep(1000);
+
+SearchContext shadow2 = shadow1.findElement(By.cssSelector("#nested-shadow-dom")).getShadowRoot();
+Thread.sleep(1000);
+shadow2.findElement(By.cssSelector("#multi-nested-shadow-element"));
+
+-----------------------------------------------------------------------------------------
+
+Day-40 : 
+
+Apache poi Library : 
+-------------------------
+
+pom.xml : 
+-----------------
+
+<!-- https://mvnrepository.com/artifact/org.apache.poi/poi -->
+	<dependency>
+    <groupId>org.apache.poi</groupId>
+    <artifactId>poi</artifactId>
+    <version>5.4.1</version>
+	</dependency>
+	
+	<!-- https://mvnrepository.com/artifact/org.apache.poi/poi-ooxml -->
+	<dependency>
+    <groupId>org.apache.poi</groupId>
+    <artifactId>poi-ooxml</artifactId>
+    <version>5.4.1</version>
+	</dependency>
+  
+
+ExcelFile -- WOrkbook -- Seets -- row & cells
+
+FileInputStream ---Reading
+FileOutputStream --- writing
+
+XSSFWorkbook --- Workbook
+XSSfSheet    --- Sheet
+XSSFRow      --- Row
+XSSFCell     --- Cell
+
+-----------------------------------------------------------------------------------------
+
+Day-41 : 
+
+ExcelUtils : 
+-------------------------
+
+Data Driven Testing : 
+--------------------------------
+
+1. Functionality  
+2. Prepare Test Data in excel
+3. Develop automation script
+
+-----------------------------------------------------------------------------------------
+
+Day-42 : TestNG -- Testing New Generation : 
+
+------------------------------------------
+
+Java based unit testing Tool 
+
+Advantages : 
+-------------------------
+1. Test Cases and Test Suits 
+2. Grouping of Test Cases
+3. Prioritize
+4. Parameterizations
+5. Parallel Testing
+6. reports
+
+TestNG Configurations : 
+---------------------------------------
+
+1. Install Testng from eclipse marketplace
+2. Add library in Java build path/dependencies in pom.xml file
+
+@Test --annotation
+
+1. TestNG Executes the Test methods based on the alphabetical order
+2. @Test(priority=num) controls the Order of execution.
+3. Once you provide the priority to the test methods, then order of methods is not considered.
+4. Priorities can be Random number( there is no need of consecutive num)
+5. If Priority not mentioned then that it will consider as 0.
+6. If Priority of 2 methods are same then those methods will execute in Alphabetical order
+7. Negative values also allowed for the priorates
+8. TestNG executes the test methods only if they have annotation called @Test 
+
+
+Execute the Test cases using xml files 
+
+Test xml files : 
+------------------------
+1. Generate automatically
+2. generate manually
+
+Test Suits --- Test cases --- test steps --- xmlfile --- classes --- tesut methods
+
+2 Things achieved using xml file 
+-------------------------------------
+1. Execute the group of cases as 1 suit
+2. We can generate testing reports (default)
+
+----------------------------------------------------------------------------------------------------------
+
+Day-43 : TestNG -- Testing New Generation : 
+
+------------------------------------------
+
+Annotations : 
+-----------------
+
+@Test
+
+@BeforeMethod
+@AfterMethod
+
+@BeforeClass
+@AfterClass
+
+@BeforeTest
+@AfterTest
+
+@BeforeSuit
+@AfterSuit
+
+TC1 : 
+---------
+1. Login	--- @BeforeMethod
+2. Search	--- @Test
+3. Logout	--- @AfterMethod
+4. Login
+5. Adv-Search
+6. Logout
+
+TC2 : 
+---------
+1. Login	--- @BeforeClass
+2. Search	--- @Test
+3. Adv-Search	--- @Test
+6. Logout	--- @AfterClass
+
+
+XML file : 
+---------------------------------
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+
+<suite name="Suite2">
+
+  <test name="Test2">
+  
+    <classes>
+      <class name="Day_43_1.AllAnnotations"/>
+    </classes>
+    
+  </test> <!-- TestAnnotationss1 -->
+  
+  
+</suite> <!-- Suite1 -->
+
+
+-----------------------------------------------------------------------------------
+
+Assertions : Validation points
+
+2 kinds of assertions
+--------------------------
+1. Hard Assertions
+2. Soft Assertions
+
+Hard Assertions : 
+------------------------------------
+We can access from assert class
+methods are static
+*if hard assertions got failed then rest of the Testes will not be executed.
+
+
+Soft Assertions : 
+-------------------------------------
+We can access through SoftAssert object.
+SoftAsser sa=new SoftAssert();
+sa.assertTue()
+If SoftAssertion got failed then rest of the Testes also be executed.
+
+----------------------------------------------------------------------------------------------------------
+
+Day-44 : TestNG -- Dependency Methods : 
+------------------------------------------
+
+OpenApp
+Login
+Search
+AdvSearch
+Logout
+
+ dependsOnMethods= {"Method1","Method2"}
+---------------------------------------
+
+grouping ; 
+----------
+
+class1	:	m1,m2,m3........
+class2	:	m4,m5,m6........
+class3	:	m7,m6,m9........
+
+
+sanity
+regression
+fubctional
+
+LoginByEmail		: sanity
+LoginByfacebook		: sanity
+LoginBytwitter		: sanity
+
+SignUpByEmail		: regression
+SignUpByfacebook	: regression
+SignUpBytwitter		: regression
+
+
+PaymentinRupees		: sanity , regression (functional)
+PaymentinDolalrs	: sanity , regression (functional)
+
+
+using xml we can able to execute as per below
+---------------------------------------------------------
+1. All Sanity tests
+2. All Regression tests
+3. All sanity but not regression
+4. All regression but not sanity
+5. all methods which are all belongs to both sanity and regression
+
+------------------------------------------------------------------------
+
+
+Day-45 : 
+Parameterization : 
+------------------------------------------
+1. @DataProvider ----- Data driven Testing
+2. Using xml files ---- Parallel Testing
+ 
+
+Parallel Testing using xml files : 
+---------------------------------------------
+1. Created Test cases
+2. Created xml file to run the Test cases
+3. Passed browser name parameter from xml file and received in setup method
+4. Execute the Test case on chrome firefox and edge browser (serial/sequential execution)
+5. Execute the Test case on chrome firefox and edge browser (Parallel execution)
+
+-----------------------------------------------------------------------------------------------
+
+
+
+Day-46 : 
+TestNG Listeners    : https://javadoc.io/static/org.testng/testng/7.9.0/org/testng/ITestListener.html
+------------------------------------------
+
+1. Create Testcase
+2. Create Listener class
+3. Create xml file and include both test case and Listener class 
+
+
+2 Ways to implement the Listener classes
+---------------------------------------------------------------
+Method-1
+---------------- 
+
+class MyListener implements ITestListener
+{
+}
+
+Method-2
+----------------
+class MyListener extends TestListenerAdapter
+{
+}
+
+
+-------------------------------------------------
+
+Extent Reports : 
+-----------------------------
+ExtentSparkReporter
+ExtentReports
+ExtentTest
+
+-----------------------------------------------------------------------------------------------
+
+
+
+Day-47 : 
+Page Object Module 
+------------------------------------------
+
+Test Cases : 
+-----------------
+Locators
+Test Methods ---- Code ---- Validations + Actions 
+
+
+2 Approaches there to Create Page Object Classes : 
+-------------------------------------------------------------
+1. Without Using Page Factory
+2. Using pageFactory
+
+-------------------------------------------
+
+WebElement usertxt = driver.findelements(By.Xpath("//input[@id='UserName']"));
+
+By loc=By.Xpath("//input[@id='UserName']");
+driver.findElement(loc).sendKeys("L1_user");
+
+
+-----------------------------------------------------------------------------------------------
+
+
+
+Day-48 : 
+Automation Framework :  
+------------------------------------------
+We Organize automation provect files /folders in structured manner.
+
+Objectives : 
+--------------------
+1. Re-Useabiity
+2. Maintainablity
+3. Readability
+
+
+Types of FrameWorks : 
+--------------------------------
+1. Builtin FrameWorks : 
+
+Ex : testng, junit, cucumber, robot etc..
+
+2. customized FrameWork (user defined): 
+
+Ex : modular FrameWork, data driven, Keywork driven, hybrid driven etc..
+
+Phases/Stages : 
+---------------------------
+1. Analysing AUT
+-Number of Pages
+-What are all the Elements /how/type
+-what need to automate / what we cannot automate
+
+2. Choose Test Cases for Automation : 
+
+3. Design & Development of FrameWork : 
+
+4. Execution : Local, Remotely
+
+5. Maintenance : 
+
+E-Commerce Domain : 
+-------------------------
+1. Frontend Operations (By Customer/By User)
+-register
+-login
+-cart
+-track order
+- review
+etc..
+
+2. Backend Operations (Admins/backend team)
+-inventory
+-reports
+-products
+-customers
+-store
+etc..
+
+
+https://tutorialsninja.com/demo/
+
+-----------------------------------------------------------------------------------------------
+
+
+
+Day-49 : 
+Hybrid Automation Framework :  
+------------------------------------------
+
+https://www.opencart.com/
+Register
+Login
+
+Folder structure :
+---------------------------
+
+📂 opencart
+ └── src/test/java
+      ├── 📁 pageObjects
+      ├── 📁 testBase
+      ├── 📁 testCases
+      └── 📁 utilities
+ └── src/test/resources
+ └── 📚 JRE System Library
+ ├── 📁 logs
+ ├── 📁 reports
+ ├── 📁 screenshots
+ ├── 📁 src
+ ├── 📁 target
+ ├── 📁 testData
+ ├── 📄 pom.xml
+ └── 📄 TestNG.xml
+
+
+-----------------------------------------------------------------------------------------------
+
+
+Day-50 : 
+Logging : Record all the events in the form of text :  
+--------------------------------------------------------
+
+Log levels - All<Trace <Debug <Info <Warn <Error <fatal <Off
+
+Appenders : Where logs need to be generate (Console/logs)
+Loggers : What type of logs need to be generate(Log levels - All<Trace <Debug <Info <Warn <Error <fatal <Off).
+
+-----------------------------------------------------------------------------------------------
+
+Day-51 : 
+Data Driver test :  
+--------------------------------------------------------
+
+Day-53 : 
+Run Test case on Selenium GRID :  
+--------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
