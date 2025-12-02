@@ -1,0 +1,557 @@
+https://youtu.be/R5UFQK0cMSs?si=nJylLqcWeKpP3pX0
+
+1. Create Project
+2. Create package under SRC ----> Day_1
+3. Create class for the package ---->  FirstJavaProgramm
+
+
+---------------------------------------------------------------------
+
+First Program : 
+
+package Day_1;
+
+public class FirstJavaProgramm {
+	
+	public static void main (String[] args) {
+		
+//Print The message : 
+		
+		System.out.println("Welcome to Java Danesh");	
+		
+//Calculation : 
+		
+		System.out.println(20+10);
+		System.out.println(20-10);
+		System.out.println(20*10);
+		System.out.println(20/10);
+		
+	}
+}
+
+---------------------------------------------------------------------
+
+Second Program : 
+
+
+package Day_1;
+
+public class SecondJavaProgram {
+
+	public static void main(String[] args) {
+
+		//System.out.println("Welcome to Java Danesh");
+//ENter Syso and click Cntrl+Space bar
+		
+		System.out.println("Welcome to Java Danesh");
+		System.out.println("Welcome to Java Danesh");
+		System.out.println("Welcome to Java Danesh");
+		System.out.println("Welcome to Java Danesh");
+		System.out.println("Welcome to Java Danesh");
+	}
+
+}
+
+---------------------------------------------------------------------
+
+Commenting method : 
+Single line comment : //
+
+Multi line comment : /*      */
+
+---------------------------------------------------------------------
+Day_2
+
+**  Variables & Data Types (int, float, char, boolean, etc.)
+
+int x=100
+float itemprice=10.25
+int age=10
+String name = "Danesh"
+Char grad='A'
+
+package Day_2;
+
+public class Veriables {
+	
+	public static void main(String[] args) 
+	
+	{
+		//int a ;  //declaration
+		//a=100;   //assignment
+	/*	
+	int a=100;  //declaration + assignement
+		
+	System.out.println(a);//100
+	
+	a=200;
+	System.out.println(a);//200
+	*/
+		
+		//Approach 1
+		
+		/*
+		 int a =100;
+		 int b =100;
+		 int c =100;
+		 */
+		
+		//Approach 2   ---Applicable only if all are same data type
+		
+		/*
+		int a, b, c
+		a =100;
+		b =100;
+		c =100;
+				 */
+		
+		//Approach 3   ---Applicable only if all are same data type
+		
+
+		 int a=100, b=200, c=300;
+	
+		
+		System.out.println("The Value of a is :"+a);
+		System.out.println("The Value of a is :"+b);
+		System.out.println("The Value of a is : "+c);
+		
+		System.out.println(a+"  "+b+"  "+c);
+
+	}
+
+}
+
+-------------------------------------------------------------------------------------------------------------------------
+
+** DataTypes : 
+
+1. Premitive : 
+byte, short, int, long ------> number without decimal
+float, double -------> decimal numbers
+char -----> single characters
+Boolean -----> true/false
+
+2. Non-Prenitive/derived/collections
+String
+ArrayList
+HashMap
+HashSet
+etc....
+
+
+
+
+
+---------------------------------------------------------------------
+Day-3
+** Operators + - * / %
+incremental/decremental operators  ++ --
+assignment operators += -= *= /= %=
+ternary operators   ? : 
+
+--------------------------------------------------------------------------
+Day 4 : 
+
+Control Statements : 
+
+1. Conditional Statements
+2. Looping/iterative Statements
+3. jumping Statements
+
+1. Conditional Statements : 
+---------------------------
+if
+if else
+nested if else
+switch case
+
+--------------------------------------------------------------------------
+Day 5 : 
+
+2. Looping / Iterative Statements
+
+while loop
+do while loop
+for loop
+enhance for loop / for each loop
+
+Print 1-10 number
+
+a. initialization (from where to start)
+b. Condition (how many time implement)
+c. inc/dec
+
+
+1. while Loop : 
+
+--------------------------------
+
+while (comdition)
+{
+Statement
+inc/dec
+}
+
+2. Do while Loop : 
+
+--------------------------------
+
+do 
+{
+statements 
+inc/dec
+}while(condition)
+
+3. for Loop : 
+
+--------------------------------
+
+for (initialization; condition; inc/dec)
+{
+Statements
+}
+
+
+3. jumping / break Statements
+
+----------------------------------
+
+break
+continue
+
+--------------------------------------------------------------------------
+Day 6 : 
+
+Array : 
+
+Single dimensional Array
+two dimensional Array
+
+
+--------------------------------------------------------------------------
+Day 7  : 
+
+Array : Examples on Array
+
+Ex 1 : Search an element in array 
+Ex 2 : Identify the count of element in Array
+EX 3 : Sorting an Array
+using Arrays.sort();
+Ex 4 : Print Arrays in reverse order 
+
+
+--------------------------------------------------------------------------
+Day 8  : 
+
+Strings : 
+
+// * % ^ & ( )  ----> These we cannot use as delimeters
+
+--------------------------------------------------------------------------
+Day 9  : 
+
+Strings : Reverse string
+
+--------------------------------------------------------------------------
+Day 10  : 
+
+Object Oriented Programming : 
+
+class
+object
+polymorphism
+Encapsulation
+Inheritance
+Data Abstraction
+
+
+-----
+class : It is collection of attributes and behaviours
+
+Animal :- dog, elephant, horse etc..
+
+Students : Kim, David, Ravi
+
+object is an instance of a class 
+
+
+class 
+------------------------
+1. class is collection of variables and methods.
+2. class is logical entity/blue print.
+3. will not occupy space in the memory.
+
+class Employee 
+{
+Veriable
+methods
+}
+
+
+object 
+-----------
+1. Object will be created by using class.
+2. Object is physical entity.
+3. Occupy space in the memory.
+4. We can create multiple Object for a single class.
+
+new Employee();
+
+
+-------------------------------------------------------------------------------
+
+Day-11 : 
+
+Methods : 
+-------------------------------------
+
+Block or group[ of statements which will perform certain task.
+We have to call the method through object.
+
+1. No Params No Returns value
+2. No Params Returns value
+3. Takes Params No Returns value
+4. Takes Params Returns value
+
+
+String s=new String("Welcome");
+int len=s.length() 	---No Params Returns Value.
+String sub=s.substring(2,5)
+
+How Many ways we can use store data into variables
+-----------------------------------------------------------------
+
+1. By Using object reference method
+2. Method
+3. Constructor
+
+
+2. Method : 
+-------------------------------------------------------------------
+1. Method name can be anything.
+2. method may or may not be returns value.
+3. If Method is not returning any value then specify void.
+4. Methods can take parameters /arguments.
+5. We have to invoke / call methods explicitly through object.
+6. Used for specifying  logic.
+
+3.Constructor : 
+--------------------------------------------------------------------
+1. Constructor name should be as same as class name.
+2. Constructor will never return as value(not even void).
+3. We don't specify the void.
+4. Constructor can take parameters / arguments.
+5. Constructor automatically invoked at the time of object creation.
+6. Used for initializing the value of variables.
+
+
+Constructors : 
+-----------------------------------
+1. Default Constructors
+2. parameterised Constructors.
+
+-----------------------------------------------------------------------------
+
+Day-12 : 
+PolyMorphism 
+
+One thing can have multiple forms .
+
+Shape : Circle, Square, rectangle, Triangle etc...
+Water : Vapour, Ice etc...
+
+We can use polymorphism using overloading..
+
+void m1()
+void m1()
+void m1()
+
+
+4 roles are applicable
+------------------------------------------
+1. Method name should be same .
+2. Number of parameters should be different.
+3. Data parameter should be different .
+4. Order of parameter should be different.
+
+
+Encapsulation : 
+---------------------------------------------------------
+Wrapping up of data and methods into single unit(class).
+1. All variables should be private.
+2. For every variable there should be 2 methods.(get & set)
+3. Variables can be operated only through methods.
+
+-------------------------------------------------------------------------------------------
+
+Day-13:
+----------------------
+this keyword
+
+2 types of variables
+----------------------------
+1. class variables/instance variables
+2. Local variables.
+
+
+Static 
+----------------------------------------------------------------
+Static keyword can be applied for variables & methods
+
+Static variables
+Static Methods
+
+non-static variable.
+non-static methods.
+
+1. Static methods can access static stuffs directly (Without object).
+2. Static methods  can access non-static stuff through object.
+3. non-Static methods can access static stuffs directly (Without object).
+
+clas test
+{
+static String s="Welcome"
+}
+
+Test.s.length();
+
+class System
+{
+static PrintStream out
+}
+System.out.println()
+
+public static void main(String[] args)
+{
+}
+
+Day-14:
+----------------------
+Inheritance and types of inheritance
+
+Acquiring all the properties(variables) & behaviours(methods) from one class to another class ----inheritance.
+
+Objective : 
+----------------------------
+1. Re-Usability
+2. Avoid duplications
+
+types : 
+-----------------
+1. Single
+2. Multi level
+3. Hierarchy
+4. Multiple
+
+--------------------------------------------------------------------------------------------
+
+Day-15:
+----------------------
+Method Overriding :
+-------------------
+1. Possible only in multiple classes.
+2. We should not change the signature of the method but body we should change.
+3. method names are same.
+4. belongs to inheritance.
+-------------------------------------------------
+
+Method Overloading :
+-----------------------
+1. Possible in single and multiple classes
+2. We should change the signature of the method.
+3. Method names are same.
+4. belongs to polymorphism.
+
+-------------------------------------------------
+
+final :- variables, methods, class 
+--------------------------------------
+
+1. variables : Can't able to change the variable(constant).
+2. methods : Can't able to change the Method(constant).
+3. class : Can't able to change the class(constant).
+
+
+Super : 
+-----------------------------------------------------
+1. Super keyword will be used to invoke the immediate parent class variable.
+2. Super keyword will be used to invoke the immediate parent class method.
+
+----------------------------------------------------------------------------------------
+
+Day-16 : 
+---------------------------------
+Data Abstraction : interface concepts in Java
+
+Data abstraction : 
+--------------------------
+
+Abstraction is the process of hiding the implementation details and showing only functionality to the User.
+
+1. Abstract class
+2. Interface
+
+
+Interface : 
+----------------------------
+1. An Interface is a blue print of class.
+2. Interface contains final and static variables.
+3. Interface contains abstract methods(also allowed default methods & static methods from jav8 onwards).
+4. An abstract method is a method contains signature but not body(Un-Implemented method).
+5. Methods in Interface are public.
+6. Interface supports the functionality of multiple inheritance.
+7. We can define Interface with Interface keywords.
+8. A class extends another class, An Interface extends another Interface but implements an Interface.
+9. We can create object reference for Interface but we can instantiate Interface.
+
+------------------------------------------------------------------------------------------------------------------------------
+
+Day-17 : 
+---------------------------------
+Wrapper classes 
+
+------------------
+
+String s="Welcome"
+String s=new String("Welcome")
+
+int -- Integer
+float -- Float
+double -- Double
+char -- Character
+Boolean -- Boolean
+
+---------------------------------
+
+Scenario 1 : String ----> int,double,boolean,char
+Scenario 2 : int,double,boolean,char ---->String
+
+1. String ---> int : Integer.parsenInt(String value)
+1. String ---> double : Double.parsenDouble(String value)
+1. String ---> boolean : Boolean.parsenBoolean(String value)
+1. String ---> char : Not Possible
+
+any data type to String 
+String.Valueof() ------> this will convert all data type to String format
+
+ArrayList arr =new ArrayList();
+
+ArrayList<Integer> arr =new ArrayList<Integer>();  //valid
+
+ArrayList<int> arr =new ArrayList<int>();  //Not-Valid
+
+---------------------------------------------------------------------------------
+
+Packages & Access Modifier : 
+------------------------------------------------
+
+built-in packages
+User defined packages
+
+Access modifier : 
+----------------------
+1. public	----> Directly access all variables and methods everywhere
+2. protected	----> Accessible outside the package through inheritance
+3. default	----> Access within the package
+4. private	----> Access within the class
+
